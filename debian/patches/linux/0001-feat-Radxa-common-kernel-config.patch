@@ -14,7 +14,7 @@ new file mode 100644
 index 000000000000..f5bca1bdaf69
 --- /dev/null
 +++ b/src/arch/arm64/configs/radxa.config
-@@ -0,0 +1,1132 @@
+@@ -0,0 +1,1133 @@
 +# Enable FPDT on supported platforms
 +CONFIG_ACPI_FPDT=y
 +
@@ -638,6 +638,7 @@ index 000000000000..f5bca1bdaf69
 +CONFIG_MALI470=y
 +CONFIG_MALI_MIDGARD=m
 +CONFIG_MALI_BIFROST=m
++CONFIG_MALI_PLATFORM_NAME="rk"
 +
 +# Enable audio support
 +CONFIG_SOUND=m

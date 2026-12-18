@@ -1,4 +1,4 @@
 [submodule "src"]
 	path = src
-	url = https://github.com/radxa/kernel.git
-	branch = linux-6.1-stan-rkr4.1
+	url = https://github.com/haoyoufine/kernel.git
+	branch = linux-6.12-stan-rkr1.1-local
